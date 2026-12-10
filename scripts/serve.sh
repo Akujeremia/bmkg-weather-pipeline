@@ -25,3 +25,4 @@ else
     echo "[$TANGGAL $WAKTU] [ERROR] File $CSV_LATEST tidak ditemukan!" | tee -a "$LOG_FILE"
     exit 1
 fi
+# Auto-deploy verified via Git Hook
